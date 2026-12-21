@@ -1,5 +1,7 @@
 # Pacwyn27 iOS IPA Downloads
 
-Latest IPA: [Download Pacwyn27-mod.ipa](../../releases/latest/download/Pacwyn27-mod.ipa)
+Download page: https://pwscorpion.github.io/pacwyn27-download/
 
-See Releases for version history and install files.
+Latest IPA direct link: https://github.com/pwscorpion/pacwyn27-download/releases/latest/download/Pacwyn27-mod.ipa
+
+Releases / updates: https://github.com/pwscorpion/pacwyn27-download/releases
